@@ -2,6 +2,10 @@
 
 Interactive viewer for PamGene kinase activity profiling (PTK and STK PamChip arrays) of HaCaT keratinocytes after siRNA knockdown of PTK6 or SRMS, with an independent reanalysis of the exported signal values and a comparison with the PamGene report (March 13, 2026).
 
+## Viewing
+
+The viewer is available at https://khaichung2807.github.io/kinomics/. It is a single HTML file with the data embedded, so it can also be downloaded and opened locally in a web browser.
+
 ## Design
 
 - Groups: non-treated control, scrambled siRNA, siPTK6, siSRMS; n = 3 per group across three chips (barcodes).
